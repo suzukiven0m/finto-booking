@@ -1,0 +1,6 @@
+prefect>=3.0
+pandas>=2.0
+numpy
+psycopg2-binary
+# facoltativo, solo per sorgenti non PostgreSQL (MySQL, SQL Server...):
+# sqlalchemy

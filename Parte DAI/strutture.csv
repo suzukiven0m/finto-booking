@@ -1,0 +1,7 @@
+id_struttura,nome,localita,area,categoria,unita_totali,periodi_apertura,servizi
+S01,Hotel Riva del Lago,Orta San Giulio (NO),lago,Hotel 4 stelle,36,dal 1 marzo al 15 novembre,"Spa, terrazza sul lago, ristorante, parcheggio a pagamento"
+S02,Hotel Belvedere,Stresa (VB),lago,Hotel 3 stelle,30,dal 15 marzo al 31 ottobre,"Lungolago, colazione a buffet, parcheggio gratuito"
+S03,Residence Le Palme,Cannobio (VB),lago,Residence,20,dal 1 aprile al 31 ottobre,"Appartamenti con cucina, lavanderia, piscina, parcheggio gratuito"
+S04,Hotel Cime Bianche,Bardonecchia (TO),montagna,Hotel 4 stelle,32,dal 5 dicembre al 31 dicembre; dal 1 gennaio al 12 aprile; dal 20 giugno al 10 settembre,"Spa, skiroom, ristorante, navetta per gli impianti"
+S05,Chalet Alpino,Limone Piemonte (CN),montagna,Hotel 3 stelle,18,dal 5 dicembre al 31 dicembre; dal 1 gennaio al 12 aprile; dal 20 giugno al 10 settembre,"Ristorante, skiroom, parcheggio limitato"
+S06,Hotel Monte Rosa,Macugnaga (VB),montagna,Hotel 3 stelle,26,dal 6 dicembre al 31 dicembre; dal 1 gennaio al 6 aprile; dal 27 giugno al 7 settembre,"Cucina tipica, giardino, skiroom"

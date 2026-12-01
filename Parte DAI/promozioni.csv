@@ -1,0 +1,5 @@
+codice_promo,descrizione,sconto_pct,canali
+EARLY60,Prenota con almeno 60 giorni di anticipo,10,"Sito, Telefono, Agenzia"
+LASTMIN,"Last minute: prenotazione entro 4 giorni dall'arrivo, solo bassa e media stagione",8,Tutti
+SKI3,"Pacchetto neve: almeno 3 notti con arrivo da domenica a martedi (solo strutture di montagna, inverno)",12,"Sito, Telefono, Tour operator"
+NONRIMB,Tariffa non rimborsabile sui portali,10,"StayHub, TravelNest"

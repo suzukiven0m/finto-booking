@@ -1,0 +1,594 @@
+id_struttura,struttura,tipologia,stagione,periodo,valido_dal,valido_al,tariffa_notte_camera_BB,suppl_mezza_pensione_a_persona,suppl_pensione_completa_a_persona
+S01,Hotel Riva del Lago,Standard,bassa,,2025-03-01 00:00:00,2025-03-31 00:00:00,90,35,55
+S01,Hotel Riva del Lago,Standard,media,,2025-04-01 00:00:00,2025-04-16 00:00:00,120,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2025-04-17 00:00:00,2025-04-21 00:00:00,155,35,55
+S01,Hotel Riva del Lago,Standard,media,,2025-04-22 00:00:00,2025-04-23 00:00:00,120,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2025-04-24 00:00:00,2025-05-03 00:00:00,155,35,55
+S01,Hotel Riva del Lago,Standard,media,,2025-05-04 00:00:00,2025-05-31 00:00:00,120,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2025-06-01 00:00:00,2025-06-03 00:00:00,155,35,55
+S01,Hotel Riva del Lago,Standard,media,,2025-06-04 00:00:00,2025-06-14 00:00:00,120,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2025-06-15 00:00:00,2025-07-31 00:00:00,155,35,55
+S01,Hotel Riva del Lago,Standard,altissima,,2025-08-01 00:00:00,2025-08-24 00:00:00,205,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2025-08-25 00:00:00,2025-08-31 00:00:00,155,35,55
+S01,Hotel Riva del Lago,Standard,media,,2025-09-01 00:00:00,2025-10-05 00:00:00,120,35,55
+S01,Hotel Riva del Lago,Standard,bassa,,2025-10-06 00:00:00,2025-11-15 00:00:00,90,35,55
+S01,Hotel Riva del Lago,Standard,bassa,,2026-03-01 00:00:00,2026-03-31 00:00:00,95,35,55
+S01,Hotel Riva del Lago,Standard,media,,2026-04-01 00:00:00,2026-04-01 00:00:00,125,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2026-04-02 00:00:00,2026-04-06 00:00:00,160,35,55
+S01,Hotel Riva del Lago,Standard,media,,2026-04-07 00:00:00,2026-04-23 00:00:00,125,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2026-04-24 00:00:00,2026-05-03 00:00:00,160,35,55
+S01,Hotel Riva del Lago,Standard,media,,2026-05-04 00:00:00,2026-05-31 00:00:00,125,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2026-06-01 00:00:00,2026-06-03 00:00:00,160,35,55
+S01,Hotel Riva del Lago,Standard,media,,2026-06-04 00:00:00,2026-06-14 00:00:00,125,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2026-06-15 00:00:00,2026-07-31 00:00:00,160,35,55
+S01,Hotel Riva del Lago,Standard,altissima,,2026-08-01 00:00:00,2026-08-24 00:00:00,210,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2026-08-25 00:00:00,2026-08-31 00:00:00,160,35,55
+S01,Hotel Riva del Lago,Standard,media,,2026-09-01 00:00:00,2026-10-05 00:00:00,125,35,55
+S01,Hotel Riva del Lago,Standard,bassa,,2026-10-06 00:00:00,2026-11-15 00:00:00,95,35,55
+S01,Hotel Riva del Lago,Standard,bassa,,2027-03-01 00:00:00,2027-03-24 00:00:00,95,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2027-03-25 00:00:00,2027-03-29 00:00:00,165,35,55
+S01,Hotel Riva del Lago,Standard,bassa,,2027-03-30 00:00:00,2027-03-31 00:00:00,95,35,55
+S01,Hotel Riva del Lago,Standard,media,,2027-04-01 00:00:00,2027-04-23 00:00:00,130,35,55
+S01,Hotel Riva del Lago,Standard,alta,,2027-04-24 00:00:00,2027-04-30 00:00:00,165,35,55
+S01,Hotel Riva del Lago,Suite,bassa,,2025-03-01 00:00:00,2025-03-31 00:00:00,195,35,55
+S01,Hotel Riva del Lago,Suite,media,,2025-04-01 00:00:00,2025-04-16 00:00:00,260,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2025-04-17 00:00:00,2025-04-21 00:00:00,340,35,55
+S01,Hotel Riva del Lago,Suite,media,,2025-04-22 00:00:00,2025-04-23 00:00:00,260,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2025-04-24 00:00:00,2025-05-03 00:00:00,340,35,55
+S01,Hotel Riva del Lago,Suite,media,,2025-05-04 00:00:00,2025-05-31 00:00:00,260,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2025-06-01 00:00:00,2025-06-03 00:00:00,340,35,55
+S01,Hotel Riva del Lago,Suite,media,,2025-06-04 00:00:00,2025-06-14 00:00:00,260,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2025-06-15 00:00:00,2025-07-31 00:00:00,340,35,55
+S01,Hotel Riva del Lago,Suite,altissima,,2025-08-01 00:00:00,2025-08-24 00:00:00,440,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2025-08-25 00:00:00,2025-08-31 00:00:00,340,35,55
+S01,Hotel Riva del Lago,Suite,media,,2025-09-01 00:00:00,2025-10-05 00:00:00,260,35,55
+S01,Hotel Riva del Lago,Suite,bassa,,2025-10-06 00:00:00,2025-11-15 00:00:00,195,35,55
+S01,Hotel Riva del Lago,Suite,bassa,,2026-03-01 00:00:00,2026-03-31 00:00:00,205,35,55
+S01,Hotel Riva del Lago,Suite,media,,2026-04-01 00:00:00,2026-04-01 00:00:00,270,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2026-04-02 00:00:00,2026-04-06 00:00:00,350,35,55
+S01,Hotel Riva del Lago,Suite,media,,2026-04-07 00:00:00,2026-04-23 00:00:00,270,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2026-04-24 00:00:00,2026-05-03 00:00:00,350,35,55
+S01,Hotel Riva del Lago,Suite,media,,2026-05-04 00:00:00,2026-05-31 00:00:00,270,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2026-06-01 00:00:00,2026-06-03 00:00:00,350,35,55
+S01,Hotel Riva del Lago,Suite,media,,2026-06-04 00:00:00,2026-06-14 00:00:00,270,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2026-06-15 00:00:00,2026-07-31 00:00:00,350,35,55
+S01,Hotel Riva del Lago,Suite,altissima,,2026-08-01 00:00:00,2026-08-24 00:00:00,460,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2026-08-25 00:00:00,2026-08-31 00:00:00,350,35,55
+S01,Hotel Riva del Lago,Suite,media,,2026-09-01 00:00:00,2026-10-05 00:00:00,270,35,55
+S01,Hotel Riva del Lago,Suite,bassa,,2026-10-06 00:00:00,2026-11-15 00:00:00,205,35,55
+S01,Hotel Riva del Lago,Suite,bassa,,2027-03-01 00:00:00,2027-03-24 00:00:00,210,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2027-03-25 00:00:00,2027-03-29 00:00:00,360,35,55
+S01,Hotel Riva del Lago,Suite,bassa,,2027-03-30 00:00:00,2027-03-31 00:00:00,210,35,55
+S01,Hotel Riva del Lago,Suite,media,,2027-04-01 00:00:00,2027-04-23 00:00:00,280,35,55
+S01,Hotel Riva del Lago,Suite,alta,,2027-04-24 00:00:00,2027-04-30 00:00:00,360,35,55
+S01,Hotel Riva del Lago,Superior vista lago,bassa,,2025-03-01 00:00:00,2025-03-31 00:00:00,120,35,55
+S01,Hotel Riva del Lago,Superior vista lago,media,,2025-04-01 00:00:00,2025-04-16 00:00:00,160,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2025-04-17 00:00:00,2025-04-21 00:00:00,210,35,55
+S01,Hotel Riva del Lago,Superior vista lago,media,,2025-04-22 00:00:00,2025-04-23 00:00:00,160,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2025-04-24 00:00:00,2025-05-03 00:00:00,210,35,55
+S01,Hotel Riva del Lago,Superior vista lago,media,,2025-05-04 00:00:00,2025-05-31 00:00:00,160,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2025-06-01 00:00:00,2025-06-03 00:00:00,210,35,55
+S01,Hotel Riva del Lago,Superior vista lago,media,,2025-06-04 00:00:00,2025-06-14 00:00:00,160,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2025-06-15 00:00:00,2025-07-31 00:00:00,210,35,55
+S01,Hotel Riva del Lago,Superior vista lago,altissima,,2025-08-01 00:00:00,2025-08-24 00:00:00,270,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2025-08-25 00:00:00,2025-08-31 00:00:00,210,35,55
+S01,Hotel Riva del Lago,Superior vista lago,media,,2025-09-01 00:00:00,2025-10-05 00:00:00,160,35,55
+S01,Hotel Riva del Lago,Superior vista lago,bassa,,2025-10-06 00:00:00,2025-11-15 00:00:00,120,35,55
+S01,Hotel Riva del Lago,Superior vista lago,bassa,,2026-03-01 00:00:00,2026-03-31 00:00:00,125,35,55
+S01,Hotel Riva del Lago,Superior vista lago,media,,2026-04-01 00:00:00,2026-04-01 00:00:00,165,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2026-04-02 00:00:00,2026-04-06 00:00:00,215,35,55
+S01,Hotel Riva del Lago,Superior vista lago,media,,2026-04-07 00:00:00,2026-04-23 00:00:00,165,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2026-04-24 00:00:00,2026-05-03 00:00:00,215,35,55
+S01,Hotel Riva del Lago,Superior vista lago,media,,2026-05-04 00:00:00,2026-05-31 00:00:00,165,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2026-06-01 00:00:00,2026-06-03 00:00:00,215,35,55
+S01,Hotel Riva del Lago,Superior vista lago,media,,2026-06-04 00:00:00,2026-06-14 00:00:00,165,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2026-06-15 00:00:00,2026-07-31 00:00:00,215,35,55
+S01,Hotel Riva del Lago,Superior vista lago,altissima,,2026-08-01 00:00:00,2026-08-24 00:00:00,285,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2026-08-25 00:00:00,2026-08-31 00:00:00,215,35,55
+S01,Hotel Riva del Lago,Superior vista lago,media,,2026-09-01 00:00:00,2026-10-05 00:00:00,165,35,55
+S01,Hotel Riva del Lago,Superior vista lago,bassa,,2026-10-06 00:00:00,2026-11-15 00:00:00,125,35,55
+S01,Hotel Riva del Lago,Superior vista lago,bassa,,2027-03-01 00:00:00,2027-03-24 00:00:00,130,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2027-03-25 00:00:00,2027-03-29 00:00:00,225,35,55
+S01,Hotel Riva del Lago,Superior vista lago,bassa,,2027-03-30 00:00:00,2027-03-31 00:00:00,130,35,55
+S01,Hotel Riva del Lago,Superior vista lago,media,,2027-04-01 00:00:00,2027-04-23 00:00:00,170,35,55
+S01,Hotel Riva del Lago,Superior vista lago,alta,,2027-04-24 00:00:00,2027-04-30 00:00:00,225,35,55
+S02,Hotel Belvedere,Family,bassa,,2025-03-15 00:00:00,2025-03-31 00:00:00,100,28,45
+S02,Hotel Belvedere,Family,media,,2025-04-01 00:00:00,2025-04-16 00:00:00,135,28,45
+S02,Hotel Belvedere,Family,alta,,2025-04-17 00:00:00,2025-04-21 00:00:00,175,28,45
+S02,Hotel Belvedere,Family,media,,2025-04-22 00:00:00,2025-04-23 00:00:00,135,28,45
+S02,Hotel Belvedere,Family,alta,,2025-04-24 00:00:00,2025-05-03 00:00:00,175,28,45
+S02,Hotel Belvedere,Family,media,,2025-05-04 00:00:00,2025-05-31 00:00:00,135,28,45
+S02,Hotel Belvedere,Family,alta,,2025-06-01 00:00:00,2025-06-03 00:00:00,175,28,45
+S02,Hotel Belvedere,Family,media,,2025-06-04 00:00:00,2025-06-14 00:00:00,135,28,45
+S02,Hotel Belvedere,Family,alta,,2025-06-15 00:00:00,2025-07-31 00:00:00,175,28,45
+S02,Hotel Belvedere,Family,altissima,,2025-08-01 00:00:00,2025-08-24 00:00:00,230,28,45
+S02,Hotel Belvedere,Family,alta,,2025-08-25 00:00:00,2025-08-31 00:00:00,175,28,45
+S02,Hotel Belvedere,Family,media,,2025-09-01 00:00:00,2025-10-05 00:00:00,135,28,45
+S02,Hotel Belvedere,Family,bassa,,2025-10-06 00:00:00,2025-10-31 00:00:00,100,28,45
+S02,Hotel Belvedere,Family,bassa,,2026-03-15 00:00:00,2026-03-31 00:00:00,105,28,45
+S02,Hotel Belvedere,Family,media,,2026-04-01 00:00:00,2026-04-01 00:00:00,140,28,45
+S02,Hotel Belvedere,Family,alta,,2026-04-02 00:00:00,2026-04-06 00:00:00,185,28,45
+S02,Hotel Belvedere,Family,media,,2026-04-07 00:00:00,2026-04-23 00:00:00,140,28,45
+S02,Hotel Belvedere,Family,alta,,2026-04-24 00:00:00,2026-05-03 00:00:00,185,28,45
+S02,Hotel Belvedere,Family,media,,2026-05-04 00:00:00,2026-05-31 00:00:00,140,28,45
+S02,Hotel Belvedere,Family,alta,,2026-06-01 00:00:00,2026-06-03 00:00:00,185,28,45
+S02,Hotel Belvedere,Family,media,,2026-06-04 00:00:00,2026-06-14 00:00:00,140,28,45
+S02,Hotel Belvedere,Family,alta,,2026-06-15 00:00:00,2026-07-31 00:00:00,185,28,45
+S02,Hotel Belvedere,Family,altissima,,2026-08-01 00:00:00,2026-08-24 00:00:00,240,28,45
+S02,Hotel Belvedere,Family,alta,,2026-08-25 00:00:00,2026-08-31 00:00:00,185,28,45
+S02,Hotel Belvedere,Family,media,,2026-09-01 00:00:00,2026-10-05 00:00:00,140,28,45
+S02,Hotel Belvedere,Family,bassa,,2026-10-06 00:00:00,2026-10-31 00:00:00,105,28,45
+S02,Hotel Belvedere,Family,bassa,,2027-03-15 00:00:00,2027-03-24 00:00:00,110,28,45
+S02,Hotel Belvedere,Family,alta,,2027-03-25 00:00:00,2027-03-29 00:00:00,190,28,45
+S02,Hotel Belvedere,Family,bassa,,2027-03-30 00:00:00,2027-03-31 00:00:00,110,28,45
+S02,Hotel Belvedere,Family,media,,2027-04-01 00:00:00,2027-04-23 00:00:00,145,28,45
+S02,Hotel Belvedere,Family,alta,,2027-04-24 00:00:00,2027-04-30 00:00:00,190,28,45
+S02,Hotel Belvedere,Standard,bassa,,2025-03-15 00:00:00,2025-03-31 00:00:00,65,28,45
+S02,Hotel Belvedere,Standard,media,,2025-04-01 00:00:00,2025-04-16 00:00:00,85,28,45
+S02,Hotel Belvedere,Standard,alta,,2025-04-17 00:00:00,2025-04-21 00:00:00,110,28,45
+S02,Hotel Belvedere,Standard,media,,2025-04-22 00:00:00,2025-04-23 00:00:00,85,28,45
+S02,Hotel Belvedere,Standard,alta,,2025-04-24 00:00:00,2025-05-03 00:00:00,110,28,45
+S02,Hotel Belvedere,Standard,media,,2025-05-04 00:00:00,2025-05-31 00:00:00,85,28,45
+S02,Hotel Belvedere,Standard,alta,,2025-06-01 00:00:00,2025-06-03 00:00:00,110,28,45
+S02,Hotel Belvedere,Standard,media,,2025-06-04 00:00:00,2025-06-14 00:00:00,85,28,45
+S02,Hotel Belvedere,Standard,alta,,2025-06-15 00:00:00,2025-07-31 00:00:00,110,28,45
+S02,Hotel Belvedere,Standard,altissima,,2025-08-01 00:00:00,2025-08-24 00:00:00,145,28,45
+S02,Hotel Belvedere,Standard,alta,,2025-08-25 00:00:00,2025-08-31 00:00:00,110,28,45
+S02,Hotel Belvedere,Standard,media,,2025-09-01 00:00:00,2025-10-05 00:00:00,85,28,45
+S02,Hotel Belvedere,Standard,bassa,,2025-10-06 00:00:00,2025-10-31 00:00:00,65,28,45
+S02,Hotel Belvedere,Standard,bassa,,2026-03-15 00:00:00,2026-03-31 00:00:00,65,28,45
+S02,Hotel Belvedere,Standard,media,,2026-04-01 00:00:00,2026-04-01 00:00:00,90,28,45
+S02,Hotel Belvedere,Standard,alta,,2026-04-02 00:00:00,2026-04-06 00:00:00,115,28,45
+S02,Hotel Belvedere,Standard,media,,2026-04-07 00:00:00,2026-04-23 00:00:00,90,28,45
+S02,Hotel Belvedere,Standard,alta,,2026-04-24 00:00:00,2026-05-03 00:00:00,115,28,45
+S02,Hotel Belvedere,Standard,media,,2026-05-04 00:00:00,2026-05-31 00:00:00,90,28,45
+S02,Hotel Belvedere,Standard,alta,,2026-06-01 00:00:00,2026-06-03 00:00:00,115,28,45
+S02,Hotel Belvedere,Standard,media,,2026-06-04 00:00:00,2026-06-14 00:00:00,90,28,45
+S02,Hotel Belvedere,Standard,alta,,2026-06-15 00:00:00,2026-07-31 00:00:00,115,28,45
+S02,Hotel Belvedere,Standard,altissima,,2026-08-01 00:00:00,2026-08-24 00:00:00,150,28,45
+S02,Hotel Belvedere,Standard,alta,,2026-08-25 00:00:00,2026-08-31 00:00:00,115,28,45
+S02,Hotel Belvedere,Standard,media,,2026-09-01 00:00:00,2026-10-05 00:00:00,90,28,45
+S02,Hotel Belvedere,Standard,bassa,,2026-10-06 00:00:00,2026-10-31 00:00:00,65,28,45
+S02,Hotel Belvedere,Standard,bassa,,2027-03-15 00:00:00,2027-03-24 00:00:00,70,28,45
+S02,Hotel Belvedere,Standard,alta,,2027-03-25 00:00:00,2027-03-29 00:00:00,120,28,45
+S02,Hotel Belvedere,Standard,bassa,,2027-03-30 00:00:00,2027-03-31 00:00:00,70,28,45
+S02,Hotel Belvedere,Standard,media,,2027-04-01 00:00:00,2027-04-23 00:00:00,90,28,45
+S02,Hotel Belvedere,Standard,alta,,2027-04-24 00:00:00,2027-04-30 00:00:00,120,28,45
+S02,Hotel Belvedere,Superior vista lago,bassa,,2025-03-15 00:00:00,2025-03-31 00:00:00,80,28,45
+S02,Hotel Belvedere,Superior vista lago,media,,2025-04-01 00:00:00,2025-04-16 00:00:00,105,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2025-04-17 00:00:00,2025-04-21 00:00:00,135,28,45
+S02,Hotel Belvedere,Superior vista lago,media,,2025-04-22 00:00:00,2025-04-23 00:00:00,105,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2025-04-24 00:00:00,2025-05-03 00:00:00,135,28,45
+S02,Hotel Belvedere,Superior vista lago,media,,2025-05-04 00:00:00,2025-05-31 00:00:00,105,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2025-06-01 00:00:00,2025-06-03 00:00:00,135,28,45
+S02,Hotel Belvedere,Superior vista lago,media,,2025-06-04 00:00:00,2025-06-14 00:00:00,105,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2025-06-15 00:00:00,2025-07-31 00:00:00,135,28,45
+S02,Hotel Belvedere,Superior vista lago,altissima,,2025-08-01 00:00:00,2025-08-24 00:00:00,180,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2025-08-25 00:00:00,2025-08-31 00:00:00,135,28,45
+S02,Hotel Belvedere,Superior vista lago,media,,2025-09-01 00:00:00,2025-10-05 00:00:00,105,28,45
+S02,Hotel Belvedere,Superior vista lago,bassa,,2025-10-06 00:00:00,2025-10-31 00:00:00,80,28,45
+S02,Hotel Belvedere,Superior vista lago,bassa,,2026-03-15 00:00:00,2026-03-31 00:00:00,80,28,45
+S02,Hotel Belvedere,Superior vista lago,media,,2026-04-01 00:00:00,2026-04-01 00:00:00,110,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2026-04-02 00:00:00,2026-04-06 00:00:00,140,28,45
+S02,Hotel Belvedere,Superior vista lago,media,,2026-04-07 00:00:00,2026-04-23 00:00:00,110,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2026-04-24 00:00:00,2026-05-03 00:00:00,140,28,45
+S02,Hotel Belvedere,Superior vista lago,media,,2026-05-04 00:00:00,2026-05-31 00:00:00,110,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2026-06-01 00:00:00,2026-06-03 00:00:00,140,28,45
+S02,Hotel Belvedere,Superior vista lago,media,,2026-06-04 00:00:00,2026-06-14 00:00:00,110,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2026-06-15 00:00:00,2026-07-31 00:00:00,140,28,45
+S02,Hotel Belvedere,Superior vista lago,altissima,,2026-08-01 00:00:00,2026-08-24 00:00:00,185,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2026-08-25 00:00:00,2026-08-31 00:00:00,140,28,45
+S02,Hotel Belvedere,Superior vista lago,media,,2026-09-01 00:00:00,2026-10-05 00:00:00,110,28,45
+S02,Hotel Belvedere,Superior vista lago,bassa,,2026-10-06 00:00:00,2026-10-31 00:00:00,80,28,45
+S02,Hotel Belvedere,Superior vista lago,bassa,,2027-03-15 00:00:00,2027-03-24 00:00:00,85,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2027-03-25 00:00:00,2027-03-29 00:00:00,145,28,45
+S02,Hotel Belvedere,Superior vista lago,bassa,,2027-03-30 00:00:00,2027-03-31 00:00:00,85,28,45
+S02,Hotel Belvedere,Superior vista lago,media,,2027-04-01 00:00:00,2027-04-23 00:00:00,110,28,45
+S02,Hotel Belvedere,Superior vista lago,alta,,2027-04-24 00:00:00,2027-04-30 00:00:00,145,28,45
+S03,Residence Le Palme,Bilocale,media,,2025-04-01 00:00:00,2025-04-16 00:00:00,130,,
+S03,Residence Le Palme,Bilocale,alta,,2025-04-17 00:00:00,2025-04-21 00:00:00,170,,
+S03,Residence Le Palme,Bilocale,media,,2025-04-22 00:00:00,2025-04-23 00:00:00,130,,
+S03,Residence Le Palme,Bilocale,alta,,2025-04-24 00:00:00,2025-05-03 00:00:00,170,,
+S03,Residence Le Palme,Bilocale,media,,2025-05-04 00:00:00,2025-05-31 00:00:00,130,,
+S03,Residence Le Palme,Bilocale,alta,,2025-06-01 00:00:00,2025-06-03 00:00:00,170,,
+S03,Residence Le Palme,Bilocale,media,,2025-06-04 00:00:00,2025-06-14 00:00:00,130,,
+S03,Residence Le Palme,Bilocale,alta,,2025-06-15 00:00:00,2025-07-31 00:00:00,170,,
+S03,Residence Le Palme,Bilocale,altissima,,2025-08-01 00:00:00,2025-08-24 00:00:00,220,,
+S03,Residence Le Palme,Bilocale,alta,,2025-08-25 00:00:00,2025-08-31 00:00:00,170,,
+S03,Residence Le Palme,Bilocale,media,,2025-09-01 00:00:00,2025-10-05 00:00:00,130,,
+S03,Residence Le Palme,Bilocale,bassa,,2025-10-06 00:00:00,2025-10-31 00:00:00,100,,
+S03,Residence Le Palme,Bilocale,media,,2026-04-01 00:00:00,2026-04-01 00:00:00,135,,
+S03,Residence Le Palme,Bilocale,alta,,2026-04-02 00:00:00,2026-04-06 00:00:00,175,,
+S03,Residence Le Palme,Bilocale,media,,2026-04-07 00:00:00,2026-04-23 00:00:00,135,,
+S03,Residence Le Palme,Bilocale,alta,,2026-04-24 00:00:00,2026-05-03 00:00:00,175,,
+S03,Residence Le Palme,Bilocale,media,,2026-05-04 00:00:00,2026-05-31 00:00:00,135,,
+S03,Residence Le Palme,Bilocale,alta,,2026-06-01 00:00:00,2026-06-03 00:00:00,175,,
+S03,Residence Le Palme,Bilocale,media,,2026-06-04 00:00:00,2026-06-14 00:00:00,135,,
+S03,Residence Le Palme,Bilocale,alta,,2026-06-15 00:00:00,2026-07-31 00:00:00,175,,
+S03,Residence Le Palme,Bilocale,altissima,,2026-08-01 00:00:00,2026-08-24 00:00:00,230,,
+S03,Residence Le Palme,Bilocale,alta,,2026-08-25 00:00:00,2026-08-31 00:00:00,175,,
+S03,Residence Le Palme,Bilocale,media,,2026-09-01 00:00:00,2026-10-05 00:00:00,135,,
+S03,Residence Le Palme,Bilocale,bassa,,2026-10-06 00:00:00,2026-10-31 00:00:00,100,,
+S03,Residence Le Palme,Bilocale,media,,2027-04-01 00:00:00,2027-04-23 00:00:00,140,,
+S03,Residence Le Palme,Bilocale,alta,,2027-04-24 00:00:00,2027-04-30 00:00:00,180,,
+S03,Residence Le Palme,Monolocale,media,,2025-04-01 00:00:00,2025-04-16 00:00:00,95,,
+S03,Residence Le Palme,Monolocale,alta,,2025-04-17 00:00:00,2025-04-21 00:00:00,125,,
+S03,Residence Le Palme,Monolocale,media,,2025-04-22 00:00:00,2025-04-23 00:00:00,95,,
+S03,Residence Le Palme,Monolocale,alta,,2025-04-24 00:00:00,2025-05-03 00:00:00,125,,
+S03,Residence Le Palme,Monolocale,media,,2025-05-04 00:00:00,2025-05-31 00:00:00,95,,
+S03,Residence Le Palme,Monolocale,alta,,2025-06-01 00:00:00,2025-06-03 00:00:00,125,,
+S03,Residence Le Palme,Monolocale,media,,2025-06-04 00:00:00,2025-06-14 00:00:00,95,,
+S03,Residence Le Palme,Monolocale,alta,,2025-06-15 00:00:00,2025-07-31 00:00:00,125,,
+S03,Residence Le Palme,Monolocale,altissima,,2025-08-01 00:00:00,2025-08-24 00:00:00,160,,
+S03,Residence Le Palme,Monolocale,alta,,2025-08-25 00:00:00,2025-08-31 00:00:00,125,,
+S03,Residence Le Palme,Monolocale,media,,2025-09-01 00:00:00,2025-10-05 00:00:00,95,,
+S03,Residence Le Palme,Monolocale,bassa,,2025-10-06 00:00:00,2025-10-31 00:00:00,70,,
+S03,Residence Le Palme,Monolocale,media,,2026-04-01 00:00:00,2026-04-01 00:00:00,100,,
+S03,Residence Le Palme,Monolocale,alta,,2026-04-02 00:00:00,2026-04-06 00:00:00,130,,
+S03,Residence Le Palme,Monolocale,media,,2026-04-07 00:00:00,2026-04-23 00:00:00,100,,
+S03,Residence Le Palme,Monolocale,alta,,2026-04-24 00:00:00,2026-05-03 00:00:00,130,,
+S03,Residence Le Palme,Monolocale,media,,2026-05-04 00:00:00,2026-05-31 00:00:00,100,,
+S03,Residence Le Palme,Monolocale,alta,,2026-06-01 00:00:00,2026-06-03 00:00:00,130,,
+S03,Residence Le Palme,Monolocale,media,,2026-06-04 00:00:00,2026-06-14 00:00:00,100,,
+S03,Residence Le Palme,Monolocale,alta,,2026-06-15 00:00:00,2026-07-31 00:00:00,130,,
+S03,Residence Le Palme,Monolocale,altissima,,2026-08-01 00:00:00,2026-08-24 00:00:00,170,,
+S03,Residence Le Palme,Monolocale,alta,,2026-08-25 00:00:00,2026-08-31 00:00:00,130,,
+S03,Residence Le Palme,Monolocale,media,,2026-09-01 00:00:00,2026-10-05 00:00:00,100,,
+S03,Residence Le Palme,Monolocale,bassa,,2026-10-06 00:00:00,2026-10-31 00:00:00,75,,
+S03,Residence Le Palme,Monolocale,media,,2027-04-01 00:00:00,2027-04-23 00:00:00,100,,
+S03,Residence Le Palme,Monolocale,alta,,2027-04-24 00:00:00,2027-04-30 00:00:00,130,,
+S03,Residence Le Palme,Trilocale,media,,2025-04-01 00:00:00,2025-04-16 00:00:00,175,,
+S03,Residence Le Palme,Trilocale,alta,,2025-04-17 00:00:00,2025-04-21 00:00:00,230,,
+S03,Residence Le Palme,Trilocale,media,,2025-04-22 00:00:00,2025-04-23 00:00:00,175,,
+S03,Residence Le Palme,Trilocale,alta,,2025-04-24 00:00:00,2025-05-03 00:00:00,230,,
+S03,Residence Le Palme,Trilocale,media,,2025-05-04 00:00:00,2025-05-31 00:00:00,175,,
+S03,Residence Le Palme,Trilocale,alta,,2025-06-01 00:00:00,2025-06-03 00:00:00,230,,
+S03,Residence Le Palme,Trilocale,media,,2025-06-04 00:00:00,2025-06-14 00:00:00,175,,
+S03,Residence Le Palme,Trilocale,alta,,2025-06-15 00:00:00,2025-07-31 00:00:00,230,,
+S03,Residence Le Palme,Trilocale,altissima,,2025-08-01 00:00:00,2025-08-24 00:00:00,300,,
+S03,Residence Le Palme,Trilocale,alta,,2025-08-25 00:00:00,2025-08-31 00:00:00,230,,
+S03,Residence Le Palme,Trilocale,media,,2025-09-01 00:00:00,2025-10-05 00:00:00,175,,
+S03,Residence Le Palme,Trilocale,bassa,,2025-10-06 00:00:00,2025-10-31 00:00:00,130,,
+S03,Residence Le Palme,Trilocale,media,,2026-04-01 00:00:00,2026-04-01 00:00:00,180,,
+S03,Residence Le Palme,Trilocale,alta,,2026-04-02 00:00:00,2026-04-06 00:00:00,235,,
+S03,Residence Le Palme,Trilocale,media,,2026-04-07 00:00:00,2026-04-23 00:00:00,180,,
+S03,Residence Le Palme,Trilocale,alta,,2026-04-24 00:00:00,2026-05-03 00:00:00,235,,
+S03,Residence Le Palme,Trilocale,media,,2026-05-04 00:00:00,2026-05-31 00:00:00,180,,
+S03,Residence Le Palme,Trilocale,alta,,2026-06-01 00:00:00,2026-06-03 00:00:00,235,,
+S03,Residence Le Palme,Trilocale,media,,2026-06-04 00:00:00,2026-06-14 00:00:00,180,,
+S03,Residence Le Palme,Trilocale,alta,,2026-06-15 00:00:00,2026-07-31 00:00:00,235,,
+S03,Residence Le Palme,Trilocale,altissima,,2026-08-01 00:00:00,2026-08-24 00:00:00,310,,
+S03,Residence Le Palme,Trilocale,alta,,2026-08-25 00:00:00,2026-08-31 00:00:00,235,,
+S03,Residence Le Palme,Trilocale,media,,2026-09-01 00:00:00,2026-10-05 00:00:00,180,,
+S03,Residence Le Palme,Trilocale,bassa,,2026-10-06 00:00:00,2026-10-31 00:00:00,135,,
+S03,Residence Le Palme,Trilocale,media,,2027-04-01 00:00:00,2027-04-23 00:00:00,185,,
+S03,Residence Le Palme,Trilocale,alta,,2027-04-24 00:00:00,2027-04-30 00:00:00,245,,
+S04,Hotel Cime Bianche,Family,altissima,inverno,2025-01-01 00:00:00,2025-01-06 00:00:00,355,35,55
+S04,Hotel Cime Bianche,Family,alta,inverno,2025-01-07 00:00:00,2025-02-13 00:00:00,275,35,55
+S04,Hotel Cime Bianche,Family,altissima,inverno,2025-02-14 00:00:00,2025-02-28 00:00:00,355,35,55
+S04,Hotel Cime Bianche,Family,alta,inverno,2025-03-01 00:00:00,2025-03-15 00:00:00,275,35,55
+S04,Hotel Cime Bianche,Family,media,inverno,2025-03-16 00:00:00,2025-04-12 00:00:00,210,35,55
+S04,Hotel Cime Bianche,Family,media,estate,2025-06-20 00:00:00,2025-07-14 00:00:00,180,35,55
+S04,Hotel Cime Bianche,Family,alta,estate,2025-07-15 00:00:00,2025-08-07 00:00:00,230,35,55
+S04,Hotel Cime Bianche,Family,altissima,estate,2025-08-08 00:00:00,2025-08-23 00:00:00,305,35,55
+S04,Hotel Cime Bianche,Family,alta,estate,2025-08-24 00:00:00,2025-08-31 00:00:00,230,35,55
+S04,Hotel Cime Bianche,Family,bassa,estate,2025-09-01 00:00:00,2025-09-10 00:00:00,135,35,55
+S04,Hotel Cime Bianche,Family,bassa,inverno,2025-12-05 00:00:00,2025-12-19 00:00:00,160,35,55
+S04,Hotel Cime Bianche,Family,altissima,inverno,2025-12-20 00:00:00,2025-12-31 00:00:00,355,35,55
+S04,Hotel Cime Bianche,Family,altissima,inverno,2026-01-01 00:00:00,2026-01-06 00:00:00,370,35,55
+S04,Hotel Cime Bianche,Family,alta,inverno,2026-01-07 00:00:00,2026-02-13 00:00:00,285,35,55
+S04,Hotel Cime Bianche,Family,altissima,inverno,2026-02-14 00:00:00,2026-02-28 00:00:00,370,35,55
+S04,Hotel Cime Bianche,Family,alta,inverno,2026-03-01 00:00:00,2026-03-15 00:00:00,285,35,55
+S04,Hotel Cime Bianche,Family,media,inverno,2026-03-16 00:00:00,2026-04-01 00:00:00,220,35,55
+S04,Hotel Cime Bianche,Family,alta,inverno,2026-04-02 00:00:00,2026-04-06 00:00:00,285,35,55
+S04,Hotel Cime Bianche,Family,media,inverno,2026-04-07 00:00:00,2026-04-12 00:00:00,220,35,55
+S04,Hotel Cime Bianche,Family,media,estate,2026-06-20 00:00:00,2026-07-14 00:00:00,185,35,55
+S04,Hotel Cime Bianche,Family,alta,estate,2026-07-15 00:00:00,2026-08-07 00:00:00,240,35,55
+S04,Hotel Cime Bianche,Family,altissima,estate,2026-08-08 00:00:00,2026-08-23 00:00:00,315,35,55
+S04,Hotel Cime Bianche,Family,alta,estate,2026-08-24 00:00:00,2026-08-31 00:00:00,240,35,55
+S04,Hotel Cime Bianche,Family,bassa,estate,2026-09-01 00:00:00,2026-09-10 00:00:00,140,35,55
+S04,Hotel Cime Bianche,Family,bassa,inverno,2026-12-05 00:00:00,2026-12-19 00:00:00,165,35,55
+S04,Hotel Cime Bianche,Family,altissima,inverno,2026-12-20 00:00:00,2026-12-31 00:00:00,370,35,55
+S04,Hotel Cime Bianche,Family,altissima,inverno,2027-01-01 00:00:00,2027-01-06 00:00:00,380,35,55
+S04,Hotel Cime Bianche,Family,alta,inverno,2027-01-07 00:00:00,2027-02-13 00:00:00,290,35,55
+S04,Hotel Cime Bianche,Family,altissima,inverno,2027-02-14 00:00:00,2027-02-28 00:00:00,380,35,55
+S04,Hotel Cime Bianche,Family,alta,inverno,2027-03-01 00:00:00,2027-03-15 00:00:00,290,35,55
+S04,Hotel Cime Bianche,Family,media,inverno,2027-03-16 00:00:00,2027-03-24 00:00:00,225,35,55
+S04,Hotel Cime Bianche,Family,alta,inverno,2027-03-25 00:00:00,2027-03-29 00:00:00,290,35,55
+S04,Hotel Cime Bianche,Family,media,inverno,2027-03-30 00:00:00,2027-04-12 00:00:00,225,35,55
+S04,Hotel Cime Bianche,Standard,altissima,inverno,2025-01-01 00:00:00,2025-01-06 00:00:00,220,35,55
+S04,Hotel Cime Bianche,Standard,alta,inverno,2025-01-07 00:00:00,2025-02-13 00:00:00,170,35,55
+S04,Hotel Cime Bianche,Standard,altissima,inverno,2025-02-14 00:00:00,2025-02-28 00:00:00,220,35,55
+S04,Hotel Cime Bianche,Standard,alta,inverno,2025-03-01 00:00:00,2025-03-15 00:00:00,170,35,55
+S04,Hotel Cime Bianche,Standard,media,inverno,2025-03-16 00:00:00,2025-04-12 00:00:00,130,35,55
+S04,Hotel Cime Bianche,Standard,media,estate,2025-06-20 00:00:00,2025-07-14 00:00:00,110,35,55
+S04,Hotel Cime Bianche,Standard,alta,estate,2025-07-15 00:00:00,2025-08-07 00:00:00,145,35,55
+S04,Hotel Cime Bianche,Standard,altissima,estate,2025-08-08 00:00:00,2025-08-23 00:00:00,190,35,55
+S04,Hotel Cime Bianche,Standard,alta,estate,2025-08-24 00:00:00,2025-08-31 00:00:00,145,35,55
+S04,Hotel Cime Bianche,Standard,bassa,estate,2025-09-01 00:00:00,2025-09-10 00:00:00,85,35,55
+S04,Hotel Cime Bianche,Standard,bassa,inverno,2025-12-05 00:00:00,2025-12-19 00:00:00,100,35,55
+S04,Hotel Cime Bianche,Standard,altissima,inverno,2025-12-20 00:00:00,2025-12-31 00:00:00,220,35,55
+S04,Hotel Cime Bianche,Standard,altissima,inverno,2026-01-01 00:00:00,2026-01-06 00:00:00,230,35,55
+S04,Hotel Cime Bianche,Standard,alta,inverno,2026-01-07 00:00:00,2026-02-13 00:00:00,175,35,55
+S04,Hotel Cime Bianche,Standard,altissima,inverno,2026-02-14 00:00:00,2026-02-28 00:00:00,230,35,55
+S04,Hotel Cime Bianche,Standard,alta,inverno,2026-03-01 00:00:00,2026-03-15 00:00:00,175,35,55
+S04,Hotel Cime Bianche,Standard,media,inverno,2026-03-16 00:00:00,2026-04-01 00:00:00,135,35,55
+S04,Hotel Cime Bianche,Standard,alta,inverno,2026-04-02 00:00:00,2026-04-06 00:00:00,175,35,55
+S04,Hotel Cime Bianche,Standard,media,inverno,2026-04-07 00:00:00,2026-04-12 00:00:00,135,35,55
+S04,Hotel Cime Bianche,Standard,media,estate,2026-06-20 00:00:00,2026-07-14 00:00:00,115,35,55
+S04,Hotel Cime Bianche,Standard,alta,estate,2026-07-15 00:00:00,2026-08-07 00:00:00,150,35,55
+S04,Hotel Cime Bianche,Standard,altissima,estate,2026-08-08 00:00:00,2026-08-23 00:00:00,195,35,55
+S04,Hotel Cime Bianche,Standard,alta,estate,2026-08-24 00:00:00,2026-08-31 00:00:00,150,35,55
+S04,Hotel Cime Bianche,Standard,bassa,estate,2026-09-01 00:00:00,2026-09-10 00:00:00,85,35,55
+S04,Hotel Cime Bianche,Standard,bassa,inverno,2026-12-05 00:00:00,2026-12-19 00:00:00,100,35,55
+S04,Hotel Cime Bianche,Standard,altissima,inverno,2026-12-20 00:00:00,2026-12-31 00:00:00,230,35,55
+S04,Hotel Cime Bianche,Standard,altissima,inverno,2027-01-01 00:00:00,2027-01-06 00:00:00,235,35,55
+S04,Hotel Cime Bianche,Standard,alta,inverno,2027-01-07 00:00:00,2027-02-13 00:00:00,180,35,55
+S04,Hotel Cime Bianche,Standard,altissima,inverno,2027-02-14 00:00:00,2027-02-28 00:00:00,235,35,55
+S04,Hotel Cime Bianche,Standard,alta,inverno,2027-03-01 00:00:00,2027-03-15 00:00:00,180,35,55
+S04,Hotel Cime Bianche,Standard,media,inverno,2027-03-16 00:00:00,2027-03-24 00:00:00,140,35,55
+S04,Hotel Cime Bianche,Standard,alta,inverno,2027-03-25 00:00:00,2027-03-29 00:00:00,180,35,55
+S04,Hotel Cime Bianche,Standard,media,inverno,2027-03-30 00:00:00,2027-04-12 00:00:00,140,35,55
+S04,Hotel Cime Bianche,Suite,altissima,inverno,2025-01-01 00:00:00,2025-01-06 00:00:00,475,35,55
+S04,Hotel Cime Bianche,Suite,alta,inverno,2025-01-07 00:00:00,2025-02-13 00:00:00,365,35,55
+S04,Hotel Cime Bianche,Suite,altissima,inverno,2025-02-14 00:00:00,2025-02-28 00:00:00,475,35,55
+S04,Hotel Cime Bianche,Suite,alta,inverno,2025-03-01 00:00:00,2025-03-15 00:00:00,365,35,55
+S04,Hotel Cime Bianche,Suite,media,inverno,2025-03-16 00:00:00,2025-04-12 00:00:00,280,35,55
+S04,Hotel Cime Bianche,Suite,media,estate,2025-06-20 00:00:00,2025-07-14 00:00:00,240,35,55
+S04,Hotel Cime Bianche,Suite,alta,estate,2025-07-15 00:00:00,2025-08-07 00:00:00,310,35,55
+S04,Hotel Cime Bianche,Suite,altissima,estate,2025-08-08 00:00:00,2025-08-23 00:00:00,405,35,55
+S04,Hotel Cime Bianche,Suite,alta,estate,2025-08-24 00:00:00,2025-08-31 00:00:00,310,35,55
+S04,Hotel Cime Bianche,Suite,bassa,estate,2025-09-01 00:00:00,2025-09-10 00:00:00,180,35,55
+S04,Hotel Cime Bianche,Suite,bassa,inverno,2025-12-05 00:00:00,2025-12-19 00:00:00,210,35,55
+S04,Hotel Cime Bianche,Suite,altissima,inverno,2025-12-20 00:00:00,2025-12-31 00:00:00,475,35,55
+S04,Hotel Cime Bianche,Suite,altissima,inverno,2026-01-01 00:00:00,2026-01-06 00:00:00,495,35,55
+S04,Hotel Cime Bianche,Suite,alta,inverno,2026-01-07 00:00:00,2026-02-13 00:00:00,380,35,55
+S04,Hotel Cime Bianche,Suite,altissima,inverno,2026-02-14 00:00:00,2026-02-28 00:00:00,495,35,55
+S04,Hotel Cime Bianche,Suite,alta,inverno,2026-03-01 00:00:00,2026-03-15 00:00:00,380,35,55
+S04,Hotel Cime Bianche,Suite,media,inverno,2026-03-16 00:00:00,2026-04-01 00:00:00,290,35,55
+S04,Hotel Cime Bianche,Suite,alta,inverno,2026-04-02 00:00:00,2026-04-06 00:00:00,380,35,55
+S04,Hotel Cime Bianche,Suite,media,inverno,2026-04-07 00:00:00,2026-04-12 00:00:00,290,35,55
+S04,Hotel Cime Bianche,Suite,media,estate,2026-06-20 00:00:00,2026-07-14 00:00:00,250,35,55
+S04,Hotel Cime Bianche,Suite,alta,estate,2026-07-15 00:00:00,2026-08-07 00:00:00,320,35,55
+S04,Hotel Cime Bianche,Suite,altissima,estate,2026-08-08 00:00:00,2026-08-23 00:00:00,420,35,55
+S04,Hotel Cime Bianche,Suite,alta,estate,2026-08-24 00:00:00,2026-08-31 00:00:00,320,35,55
+S04,Hotel Cime Bianche,Suite,bassa,estate,2026-09-01 00:00:00,2026-09-10 00:00:00,185,35,55
+S04,Hotel Cime Bianche,Suite,bassa,inverno,2026-12-05 00:00:00,2026-12-19 00:00:00,220,35,55
+S04,Hotel Cime Bianche,Suite,altissima,inverno,2026-12-20 00:00:00,2026-12-31 00:00:00,495,35,55
+S04,Hotel Cime Bianche,Suite,altissima,inverno,2027-01-01 00:00:00,2027-01-06 00:00:00,510,35,55
+S04,Hotel Cime Bianche,Suite,alta,inverno,2027-01-07 00:00:00,2027-02-13 00:00:00,390,35,55
+S04,Hotel Cime Bianche,Suite,altissima,inverno,2027-02-14 00:00:00,2027-02-28 00:00:00,510,35,55
+S04,Hotel Cime Bianche,Suite,alta,inverno,2027-03-01 00:00:00,2027-03-15 00:00:00,390,35,55
+S04,Hotel Cime Bianche,Suite,media,inverno,2027-03-16 00:00:00,2027-03-24 00:00:00,300,35,55
+S04,Hotel Cime Bianche,Suite,alta,inverno,2027-03-25 00:00:00,2027-03-29 00:00:00,390,35,55
+S04,Hotel Cime Bianche,Suite,media,inverno,2027-03-30 00:00:00,2027-04-12 00:00:00,300,35,55
+S04,Hotel Cime Bianche,Superior,altissima,inverno,2025-01-01 00:00:00,2025-01-06 00:00:00,280,35,55
+S04,Hotel Cime Bianche,Superior,alta,inverno,2025-01-07 00:00:00,2025-02-13 00:00:00,215,35,55
+S04,Hotel Cime Bianche,Superior,altissima,inverno,2025-02-14 00:00:00,2025-02-28 00:00:00,280,35,55
+S04,Hotel Cime Bianche,Superior,alta,inverno,2025-03-01 00:00:00,2025-03-15 00:00:00,215,35,55
+S04,Hotel Cime Bianche,Superior,media,inverno,2025-03-16 00:00:00,2025-04-12 00:00:00,165,35,55
+S04,Hotel Cime Bianche,Superior,media,estate,2025-06-20 00:00:00,2025-07-14 00:00:00,140,35,55
+S04,Hotel Cime Bianche,Superior,alta,estate,2025-07-15 00:00:00,2025-08-07 00:00:00,180,35,55
+S04,Hotel Cime Bianche,Superior,altissima,estate,2025-08-08 00:00:00,2025-08-23 00:00:00,240,35,55
+S04,Hotel Cime Bianche,Superior,alta,estate,2025-08-24 00:00:00,2025-08-31 00:00:00,180,35,55
+S04,Hotel Cime Bianche,Superior,bassa,estate,2025-09-01 00:00:00,2025-09-10 00:00:00,105,35,55
+S04,Hotel Cime Bianche,Superior,bassa,inverno,2025-12-05 00:00:00,2025-12-19 00:00:00,125,35,55
+S04,Hotel Cime Bianche,Superior,altissima,inverno,2025-12-20 00:00:00,2025-12-31 00:00:00,280,35,55
+S04,Hotel Cime Bianche,Superior,altissima,inverno,2026-01-01 00:00:00,2026-01-06 00:00:00,290,35,55
+S04,Hotel Cime Bianche,Superior,alta,inverno,2026-01-07 00:00:00,2026-02-13 00:00:00,225,35,55
+S04,Hotel Cime Bianche,Superior,altissima,inverno,2026-02-14 00:00:00,2026-02-28 00:00:00,290,35,55
+S04,Hotel Cime Bianche,Superior,alta,inverno,2026-03-01 00:00:00,2026-03-15 00:00:00,225,35,55
+S04,Hotel Cime Bianche,Superior,media,inverno,2026-03-16 00:00:00,2026-04-01 00:00:00,170,35,55
+S04,Hotel Cime Bianche,Superior,alta,inverno,2026-04-02 00:00:00,2026-04-06 00:00:00,225,35,55
+S04,Hotel Cime Bianche,Superior,media,inverno,2026-04-07 00:00:00,2026-04-12 00:00:00,170,35,55
+S04,Hotel Cime Bianche,Superior,media,estate,2026-06-20 00:00:00,2026-07-14 00:00:00,145,35,55
+S04,Hotel Cime Bianche,Superior,alta,estate,2026-07-15 00:00:00,2026-08-07 00:00:00,190,35,55
+S04,Hotel Cime Bianche,Superior,altissima,estate,2026-08-08 00:00:00,2026-08-23 00:00:00,250,35,55
+S04,Hotel Cime Bianche,Superior,alta,estate,2026-08-24 00:00:00,2026-08-31 00:00:00,190,35,55
+S04,Hotel Cime Bianche,Superior,bassa,estate,2026-09-01 00:00:00,2026-09-10 00:00:00,110,35,55
+S04,Hotel Cime Bianche,Superior,bassa,inverno,2026-12-05 00:00:00,2026-12-19 00:00:00,130,35,55
+S04,Hotel Cime Bianche,Superior,altissima,inverno,2026-12-20 00:00:00,2026-12-31 00:00:00,290,35,55
+S04,Hotel Cime Bianche,Superior,altissima,inverno,2027-01-01 00:00:00,2027-01-06 00:00:00,300,35,55
+S04,Hotel Cime Bianche,Superior,alta,inverno,2027-01-07 00:00:00,2027-02-13 00:00:00,230,35,55
+S04,Hotel Cime Bianche,Superior,altissima,inverno,2027-02-14 00:00:00,2027-02-28 00:00:00,300,35,55
+S04,Hotel Cime Bianche,Superior,alta,inverno,2027-03-01 00:00:00,2027-03-15 00:00:00,230,35,55
+S04,Hotel Cime Bianche,Superior,media,inverno,2027-03-16 00:00:00,2027-03-24 00:00:00,175,35,55
+S04,Hotel Cime Bianche,Superior,alta,inverno,2027-03-25 00:00:00,2027-03-29 00:00:00,230,35,55
+S04,Hotel Cime Bianche,Superior,media,inverno,2027-03-30 00:00:00,2027-04-12 00:00:00,175,35,55
+S05,Chalet Alpino,Comfort,altissima,inverno,2025-01-01 00:00:00,2025-01-06 00:00:00,185,28,45
+S05,Chalet Alpino,Comfort,alta,inverno,2025-01-07 00:00:00,2025-02-13 00:00:00,145,28,45
+S05,Chalet Alpino,Comfort,altissima,inverno,2025-02-14 00:00:00,2025-02-28 00:00:00,185,28,45
+S05,Chalet Alpino,Comfort,alta,inverno,2025-03-01 00:00:00,2025-03-15 00:00:00,145,28,45
+S05,Chalet Alpino,Comfort,media,inverno,2025-03-16 00:00:00,2025-04-12 00:00:00,110,28,45
+S05,Chalet Alpino,Comfort,media,estate,2025-06-20 00:00:00,2025-07-14 00:00:00,95,28,45
+S05,Chalet Alpino,Comfort,alta,estate,2025-07-15 00:00:00,2025-08-07 00:00:00,120,28,45
+S05,Chalet Alpino,Comfort,altissima,estate,2025-08-08 00:00:00,2025-08-23 00:00:00,160,28,45
+S05,Chalet Alpino,Comfort,alta,estate,2025-08-24 00:00:00,2025-08-31 00:00:00,120,28,45
+S05,Chalet Alpino,Comfort,bassa,estate,2025-09-01 00:00:00,2025-09-10 00:00:00,70,28,45
+S05,Chalet Alpino,Comfort,bassa,inverno,2025-12-05 00:00:00,2025-12-19 00:00:00,80,28,45
+S05,Chalet Alpino,Comfort,altissima,inverno,2025-12-20 00:00:00,2025-12-31 00:00:00,185,28,45
+S05,Chalet Alpino,Comfort,altissima,inverno,2026-01-01 00:00:00,2026-01-06 00:00:00,195,28,45
+S05,Chalet Alpino,Comfort,alta,inverno,2026-01-07 00:00:00,2026-02-13 00:00:00,150,28,45
+S05,Chalet Alpino,Comfort,altissima,inverno,2026-02-14 00:00:00,2026-02-28 00:00:00,195,28,45
+S05,Chalet Alpino,Comfort,alta,inverno,2026-03-01 00:00:00,2026-03-15 00:00:00,150,28,45
+S05,Chalet Alpino,Comfort,media,inverno,2026-03-16 00:00:00,2026-04-01 00:00:00,115,28,45
+S05,Chalet Alpino,Comfort,alta,inverno,2026-04-02 00:00:00,2026-04-06 00:00:00,150,28,45
+S05,Chalet Alpino,Comfort,media,inverno,2026-04-07 00:00:00,2026-04-12 00:00:00,115,28,45
+S05,Chalet Alpino,Comfort,media,estate,2026-06-20 00:00:00,2026-07-14 00:00:00,95,28,45
+S05,Chalet Alpino,Comfort,alta,estate,2026-07-15 00:00:00,2026-08-07 00:00:00,125,28,45
+S05,Chalet Alpino,Comfort,altissima,estate,2026-08-08 00:00:00,2026-08-23 00:00:00,165,28,45
+S05,Chalet Alpino,Comfort,alta,estate,2026-08-24 00:00:00,2026-08-31 00:00:00,125,28,45
+S05,Chalet Alpino,Comfort,bassa,estate,2026-09-01 00:00:00,2026-09-10 00:00:00,75,28,45
+S05,Chalet Alpino,Comfort,bassa,inverno,2026-12-05 00:00:00,2026-12-19 00:00:00,85,28,45
+S05,Chalet Alpino,Comfort,altissima,inverno,2026-12-20 00:00:00,2026-12-31 00:00:00,195,28,45
+S05,Chalet Alpino,Comfort,altissima,inverno,2027-01-01 00:00:00,2027-01-06 00:00:00,200,28,45
+S05,Chalet Alpino,Comfort,alta,inverno,2027-01-07 00:00:00,2027-02-13 00:00:00,155,28,45
+S05,Chalet Alpino,Comfort,altissima,inverno,2027-02-14 00:00:00,2027-02-28 00:00:00,200,28,45
+S05,Chalet Alpino,Comfort,alta,inverno,2027-03-01 00:00:00,2027-03-15 00:00:00,155,28,45
+S05,Chalet Alpino,Comfort,media,inverno,2027-03-16 00:00:00,2027-03-24 00:00:00,120,28,45
+S05,Chalet Alpino,Comfort,alta,inverno,2027-03-25 00:00:00,2027-03-29 00:00:00,155,28,45
+S05,Chalet Alpino,Comfort,media,inverno,2027-03-30 00:00:00,2027-04-12 00:00:00,120,28,45
+S05,Chalet Alpino,Family,altissima,inverno,2025-01-01 00:00:00,2025-01-06 00:00:00,255,28,45
+S05,Chalet Alpino,Family,alta,inverno,2025-01-07 00:00:00,2025-02-13 00:00:00,195,28,45
+S05,Chalet Alpino,Family,altissima,inverno,2025-02-14 00:00:00,2025-02-28 00:00:00,255,28,45
+S05,Chalet Alpino,Family,alta,inverno,2025-03-01 00:00:00,2025-03-15 00:00:00,195,28,45
+S05,Chalet Alpino,Family,media,inverno,2025-03-16 00:00:00,2025-04-12 00:00:00,150,28,45
+S05,Chalet Alpino,Family,media,estate,2025-06-20 00:00:00,2025-07-14 00:00:00,130,28,45
+S05,Chalet Alpino,Family,alta,estate,2025-07-15 00:00:00,2025-08-07 00:00:00,165,28,45
+S05,Chalet Alpino,Family,altissima,estate,2025-08-08 00:00:00,2025-08-23 00:00:00,215,28,45
+S05,Chalet Alpino,Family,alta,estate,2025-08-24 00:00:00,2025-08-31 00:00:00,165,28,45
+S05,Chalet Alpino,Family,bassa,estate,2025-09-01 00:00:00,2025-09-10 00:00:00,95,28,45
+S05,Chalet Alpino,Family,bassa,inverno,2025-12-05 00:00:00,2025-12-19 00:00:00,110,28,45
+S05,Chalet Alpino,Family,altissima,inverno,2025-12-20 00:00:00,2025-12-31 00:00:00,255,28,45
+S05,Chalet Alpino,Family,altissima,inverno,2026-01-01 00:00:00,2026-01-06 00:00:00,265,28,45
+S05,Chalet Alpino,Family,alta,inverno,2026-01-07 00:00:00,2026-02-13 00:00:00,205,28,45
+S05,Chalet Alpino,Family,altissima,inverno,2026-02-14 00:00:00,2026-02-28 00:00:00,265,28,45
+S05,Chalet Alpino,Family,alta,inverno,2026-03-01 00:00:00,2026-03-15 00:00:00,205,28,45
+S05,Chalet Alpino,Family,media,inverno,2026-03-16 00:00:00,2026-04-01 00:00:00,155,28,45
+S05,Chalet Alpino,Family,alta,inverno,2026-04-02 00:00:00,2026-04-06 00:00:00,205,28,45
+S05,Chalet Alpino,Family,media,inverno,2026-04-07 00:00:00,2026-04-12 00:00:00,155,28,45
+S05,Chalet Alpino,Family,media,estate,2026-06-20 00:00:00,2026-07-14 00:00:00,135,28,45
+S05,Chalet Alpino,Family,alta,estate,2026-07-15 00:00:00,2026-08-07 00:00:00,170,28,45
+S05,Chalet Alpino,Family,altissima,estate,2026-08-08 00:00:00,2026-08-23 00:00:00,225,28,45
+S05,Chalet Alpino,Family,alta,estate,2026-08-24 00:00:00,2026-08-31 00:00:00,170,28,45
+S05,Chalet Alpino,Family,bassa,estate,2026-09-01 00:00:00,2026-09-10 00:00:00,100,28,45
+S05,Chalet Alpino,Family,bassa,inverno,2026-12-05 00:00:00,2026-12-19 00:00:00,115,28,45
+S05,Chalet Alpino,Family,altissima,inverno,2026-12-20 00:00:00,2026-12-31 00:00:00,265,28,45
+S05,Chalet Alpino,Family,altissima,inverno,2027-01-01 00:00:00,2027-01-06 00:00:00,275,28,45
+S05,Chalet Alpino,Family,alta,inverno,2027-01-07 00:00:00,2027-02-13 00:00:00,210,28,45
+S05,Chalet Alpino,Family,altissima,inverno,2027-02-14 00:00:00,2027-02-28 00:00:00,275,28,45
+S05,Chalet Alpino,Family,alta,inverno,2027-03-01 00:00:00,2027-03-15 00:00:00,210,28,45
+S05,Chalet Alpino,Family,media,inverno,2027-03-16 00:00:00,2027-03-24 00:00:00,160,28,45
+S05,Chalet Alpino,Family,alta,inverno,2027-03-25 00:00:00,2027-03-29 00:00:00,210,28,45
+S05,Chalet Alpino,Family,media,inverno,2027-03-30 00:00:00,2027-04-12 00:00:00,160,28,45
+S05,Chalet Alpino,Standard,altissima,inverno,2025-01-01 00:00:00,2025-01-06 00:00:00,155,28,45
+S05,Chalet Alpino,Standard,alta,inverno,2025-01-07 00:00:00,2025-02-13 00:00:00,115,28,45
+S05,Chalet Alpino,Standard,altissima,inverno,2025-02-14 00:00:00,2025-02-28 00:00:00,155,28,45
+S05,Chalet Alpino,Standard,alta,inverno,2025-03-01 00:00:00,2025-03-15 00:00:00,115,28,45
+S05,Chalet Alpino,Standard,media,inverno,2025-03-16 00:00:00,2025-04-12 00:00:00,90,28,45
+S05,Chalet Alpino,Standard,media,estate,2025-06-20 00:00:00,2025-07-14 00:00:00,75,28,45
+S05,Chalet Alpino,Standard,alta,estate,2025-07-15 00:00:00,2025-08-07 00:00:00,100,28,45
+S05,Chalet Alpino,Standard,altissima,estate,2025-08-08 00:00:00,2025-08-23 00:00:00,130,28,45
+S05,Chalet Alpino,Standard,alta,estate,2025-08-24 00:00:00,2025-08-31 00:00:00,100,28,45
+S05,Chalet Alpino,Standard,bassa,estate,2025-09-01 00:00:00,2025-09-10 00:00:00,55,28,45
+S05,Chalet Alpino,Standard,bassa,inverno,2025-12-05 00:00:00,2025-12-19 00:00:00,70,28,45
+S05,Chalet Alpino,Standard,altissima,inverno,2025-12-20 00:00:00,2025-12-31 00:00:00,155,28,45
+S05,Chalet Alpino,Standard,altissima,inverno,2026-01-01 00:00:00,2026-01-06 00:00:00,160,28,45
+S05,Chalet Alpino,Standard,alta,inverno,2026-01-07 00:00:00,2026-02-13 00:00:00,120,28,45
+S05,Chalet Alpino,Standard,altissima,inverno,2026-02-14 00:00:00,2026-02-28 00:00:00,160,28,45
+S05,Chalet Alpino,Standard,alta,inverno,2026-03-01 00:00:00,2026-03-15 00:00:00,120,28,45
+S05,Chalet Alpino,Standard,media,inverno,2026-03-16 00:00:00,2026-04-01 00:00:00,95,28,45
+S05,Chalet Alpino,Standard,alta,inverno,2026-04-02 00:00:00,2026-04-06 00:00:00,120,28,45
+S05,Chalet Alpino,Standard,media,inverno,2026-04-07 00:00:00,2026-04-12 00:00:00,95,28,45
+S05,Chalet Alpino,Standard,media,estate,2026-06-20 00:00:00,2026-07-14 00:00:00,80,28,45
+S05,Chalet Alpino,Standard,alta,estate,2026-07-15 00:00:00,2026-08-07 00:00:00,105,28,45
+S05,Chalet Alpino,Standard,altissima,estate,2026-08-08 00:00:00,2026-08-23 00:00:00,135,28,45
+S05,Chalet Alpino,Standard,alta,estate,2026-08-24 00:00:00,2026-08-31 00:00:00,105,28,45
+S05,Chalet Alpino,Standard,bassa,estate,2026-09-01 00:00:00,2026-09-10 00:00:00,60,28,45
+S05,Chalet Alpino,Standard,bassa,inverno,2026-12-05 00:00:00,2026-12-19 00:00:00,70,28,45
+S05,Chalet Alpino,Standard,altissima,inverno,2026-12-20 00:00:00,2026-12-31 00:00:00,160,28,45
+S05,Chalet Alpino,Standard,altissima,inverno,2027-01-01 00:00:00,2027-01-06 00:00:00,165,28,45
+S05,Chalet Alpino,Standard,alta,inverno,2027-01-07 00:00:00,2027-02-13 00:00:00,125,28,45
+S05,Chalet Alpino,Standard,altissima,inverno,2027-02-14 00:00:00,2027-02-28 00:00:00,165,28,45
+S05,Chalet Alpino,Standard,alta,inverno,2027-03-01 00:00:00,2027-03-15 00:00:00,125,28,45
+S05,Chalet Alpino,Standard,media,inverno,2027-03-16 00:00:00,2027-03-24 00:00:00,95,28,45
+S05,Chalet Alpino,Standard,alta,inverno,2027-03-25 00:00:00,2027-03-29 00:00:00,125,28,45
+S05,Chalet Alpino,Standard,media,inverno,2027-03-30 00:00:00,2027-04-12 00:00:00,95,28,45
+S06,Hotel Monte Rosa,Family,altissima,inverno,2025-01-01 00:00:00,2025-01-06 00:00:00,220,28,45
+S06,Hotel Monte Rosa,Family,alta,inverno,2025-01-07 00:00:00,2025-02-13 00:00:00,170,28,45
+S06,Hotel Monte Rosa,Family,altissima,inverno,2025-02-14 00:00:00,2025-02-28 00:00:00,220,28,45
+S06,Hotel Monte Rosa,Family,alta,inverno,2025-03-01 00:00:00,2025-03-15 00:00:00,170,28,45
+S06,Hotel Monte Rosa,Family,media,inverno,2025-03-16 00:00:00,2025-04-06 00:00:00,130,28,45
+S06,Hotel Monte Rosa,Family,media,estate,2025-06-27 00:00:00,2025-07-14 00:00:00,110,28,45
+S06,Hotel Monte Rosa,Family,alta,estate,2025-07-15 00:00:00,2025-08-07 00:00:00,145,28,45
+S06,Hotel Monte Rosa,Family,altissima,estate,2025-08-08 00:00:00,2025-08-23 00:00:00,190,28,45
+S06,Hotel Monte Rosa,Family,alta,estate,2025-08-24 00:00:00,2025-08-31 00:00:00,145,28,45
+S06,Hotel Monte Rosa,Family,bassa,estate,2025-09-01 00:00:00,2025-09-07 00:00:00,85,28,45
+S06,Hotel Monte Rosa,Family,bassa,inverno,2025-12-06 00:00:00,2025-12-19 00:00:00,100,28,45
+S06,Hotel Monte Rosa,Family,altissima,inverno,2025-12-20 00:00:00,2025-12-31 00:00:00,220,28,45
+S06,Hotel Monte Rosa,Family,altissima,inverno,2026-01-01 00:00:00,2026-01-06 00:00:00,230,28,45
+S06,Hotel Monte Rosa,Family,alta,inverno,2026-01-07 00:00:00,2026-02-13 00:00:00,175,28,45
+S06,Hotel Monte Rosa,Family,altissima,inverno,2026-02-14 00:00:00,2026-02-28 00:00:00,230,28,45
+S06,Hotel Monte Rosa,Family,alta,inverno,2026-03-01 00:00:00,2026-03-15 00:00:00,175,28,45
+S06,Hotel Monte Rosa,Family,media,inverno,2026-03-16 00:00:00,2026-04-01 00:00:00,135,28,45
+S06,Hotel Monte Rosa,Family,alta,inverno,2026-04-02 00:00:00,2026-04-06 00:00:00,175,28,45
+S06,Hotel Monte Rosa,Family,media,estate,2026-06-27 00:00:00,2026-07-14 00:00:00,115,28,45
+S06,Hotel Monte Rosa,Family,alta,estate,2026-07-15 00:00:00,2026-08-07 00:00:00,150,28,45
+S06,Hotel Monte Rosa,Family,altissima,estate,2026-08-08 00:00:00,2026-08-23 00:00:00,195,28,45
+S06,Hotel Monte Rosa,Family,alta,estate,2026-08-24 00:00:00,2026-08-31 00:00:00,150,28,45
+S06,Hotel Monte Rosa,Family,bassa,estate,2026-09-01 00:00:00,2026-09-07 00:00:00,85,28,45
+S06,Hotel Monte Rosa,Family,bassa,inverno,2026-12-06 00:00:00,2026-12-19 00:00:00,100,28,45
+S06,Hotel Monte Rosa,Family,altissima,inverno,2026-12-20 00:00:00,2026-12-31 00:00:00,230,28,45
+S06,Hotel Monte Rosa,Family,altissima,inverno,2027-01-01 00:00:00,2027-01-06 00:00:00,235,28,45
+S06,Hotel Monte Rosa,Family,alta,inverno,2027-01-07 00:00:00,2027-02-13 00:00:00,180,28,45
+S06,Hotel Monte Rosa,Family,altissima,inverno,2027-02-14 00:00:00,2027-02-28 00:00:00,235,28,45
+S06,Hotel Monte Rosa,Family,alta,inverno,2027-03-01 00:00:00,2027-03-15 00:00:00,180,28,45
+S06,Hotel Monte Rosa,Family,media,inverno,2027-03-16 00:00:00,2027-03-24 00:00:00,140,28,45
+S06,Hotel Monte Rosa,Family,alta,inverno,2027-03-25 00:00:00,2027-03-29 00:00:00,180,28,45
+S06,Hotel Monte Rosa,Family,media,inverno,2027-03-30 00:00:00,2027-04-06 00:00:00,140,28,45
+S06,Hotel Monte Rosa,Standard,altissima,inverno,2025-01-01 00:00:00,2025-01-06 00:00:00,135,28,45
+S06,Hotel Monte Rosa,Standard,alta,inverno,2025-01-07 00:00:00,2025-02-13 00:00:00,105,28,45
+S06,Hotel Monte Rosa,Standard,altissima,inverno,2025-02-14 00:00:00,2025-02-28 00:00:00,135,28,45
+S06,Hotel Monte Rosa,Standard,alta,inverno,2025-03-01 00:00:00,2025-03-15 00:00:00,105,28,45
+S06,Hotel Monte Rosa,Standard,media,inverno,2025-03-16 00:00:00,2025-04-06 00:00:00,80,28,45
+S06,Hotel Monte Rosa,Standard,media,estate,2025-06-27 00:00:00,2025-07-14 00:00:00,70,28,45
+S06,Hotel Monte Rosa,Standard,alta,estate,2025-07-15 00:00:00,2025-08-07 00:00:00,90,28,45
+S06,Hotel Monte Rosa,Standard,altissima,estate,2025-08-08 00:00:00,2025-08-23 00:00:00,115,28,45
+S06,Hotel Monte Rosa,Standard,alta,estate,2025-08-24 00:00:00,2025-08-31 00:00:00,90,28,45
+S06,Hotel Monte Rosa,Standard,bassa,estate,2025-09-01 00:00:00,2025-09-07 00:00:00,50,28,45
+S06,Hotel Monte Rosa,Standard,bassa,inverno,2025-12-06 00:00:00,2025-12-19 00:00:00,60,28,45
+S06,Hotel Monte Rosa,Standard,altissima,inverno,2025-12-20 00:00:00,2025-12-31 00:00:00,135,28,45
+S06,Hotel Monte Rosa,Standard,altissima,inverno,2026-01-01 00:00:00,2026-01-06 00:00:00,140,28,45
+S06,Hotel Monte Rosa,Standard,alta,inverno,2026-01-07 00:00:00,2026-02-13 00:00:00,110,28,45
+S06,Hotel Monte Rosa,Standard,altissima,inverno,2026-02-14 00:00:00,2026-02-28 00:00:00,140,28,45
+S06,Hotel Monte Rosa,Standard,alta,inverno,2026-03-01 00:00:00,2026-03-15 00:00:00,110,28,45
+S06,Hotel Monte Rosa,Standard,media,inverno,2026-03-16 00:00:00,2026-04-01 00:00:00,85,28,45
+S06,Hotel Monte Rosa,Standard,alta,inverno,2026-04-02 00:00:00,2026-04-06 00:00:00,110,28,45
+S06,Hotel Monte Rosa,Standard,media,estate,2026-06-27 00:00:00,2026-07-14 00:00:00,70,28,45
+S06,Hotel Monte Rosa,Standard,alta,estate,2026-07-15 00:00:00,2026-08-07 00:00:00,90,28,45
+S06,Hotel Monte Rosa,Standard,altissima,estate,2026-08-08 00:00:00,2026-08-23 00:00:00,120,28,45
+S06,Hotel Monte Rosa,Standard,alta,estate,2026-08-24 00:00:00,2026-08-31 00:00:00,90,28,45
+S06,Hotel Monte Rosa,Standard,bassa,estate,2026-09-01 00:00:00,2026-09-07 00:00:00,55,28,45
+S06,Hotel Monte Rosa,Standard,bassa,inverno,2026-12-06 00:00:00,2026-12-19 00:00:00,60,28,45
+S06,Hotel Monte Rosa,Standard,altissima,inverno,2026-12-20 00:00:00,2026-12-31 00:00:00,140,28,45
+S06,Hotel Monte Rosa,Standard,altissima,inverno,2027-01-01 00:00:00,2027-01-06 00:00:00,145,28,45
+S06,Hotel Monte Rosa,Standard,alta,inverno,2027-01-07 00:00:00,2027-02-13 00:00:00,110,28,45
+S06,Hotel Monte Rosa,Standard,altissima,inverno,2027-02-14 00:00:00,2027-02-28 00:00:00,145,28,45
+S06,Hotel Monte Rosa,Standard,alta,inverno,2027-03-01 00:00:00,2027-03-15 00:00:00,110,28,45
+S06,Hotel Monte Rosa,Standard,media,inverno,2027-03-16 00:00:00,2027-03-24 00:00:00,85,28,45
+S06,Hotel Monte Rosa,Standard,alta,inverno,2027-03-25 00:00:00,2027-03-29 00:00:00,110,28,45
+S06,Hotel Monte Rosa,Standard,media,inverno,2027-03-30 00:00:00,2027-04-06 00:00:00,85,28,45
+S06,Hotel Monte Rosa,Superior,altissima,inverno,2025-01-01 00:00:00,2025-01-06 00:00:00,170,28,45
+S06,Hotel Monte Rosa,Superior,alta,inverno,2025-01-07 00:00:00,2025-02-13 00:00:00,130,28,45
+S06,Hotel Monte Rosa,Superior,altissima,inverno,2025-02-14 00:00:00,2025-02-28 00:00:00,170,28,45
+S06,Hotel Monte Rosa,Superior,alta,inverno,2025-03-01 00:00:00,2025-03-15 00:00:00,130,28,45
+S06,Hotel Monte Rosa,Superior,media,inverno,2025-03-16 00:00:00,2025-04-06 00:00:00,100,28,45
+S06,Hotel Monte Rosa,Superior,media,estate,2025-06-27 00:00:00,2025-07-14 00:00:00,85,28,45
+S06,Hotel Monte Rosa,Superior,alta,estate,2025-07-15 00:00:00,2025-08-07 00:00:00,110,28,45
+S06,Hotel Monte Rosa,Superior,altissima,estate,2025-08-08 00:00:00,2025-08-23 00:00:00,145,28,45
+S06,Hotel Monte Rosa,Superior,alta,estate,2025-08-24 00:00:00,2025-08-31 00:00:00,110,28,45
+S06,Hotel Monte Rosa,Superior,bassa,estate,2025-09-01 00:00:00,2025-09-07 00:00:00,65,28,45
+S06,Hotel Monte Rosa,Superior,bassa,inverno,2025-12-06 00:00:00,2025-12-19 00:00:00,75,28,45
+S06,Hotel Monte Rosa,Superior,altissima,inverno,2025-12-20 00:00:00,2025-12-31 00:00:00,170,28,45
+S06,Hotel Monte Rosa,Superior,altissima,inverno,2026-01-01 00:00:00,2026-01-06 00:00:00,175,28,45
+S06,Hotel Monte Rosa,Superior,alta,inverno,2026-01-07 00:00:00,2026-02-13 00:00:00,135,28,45
+S06,Hotel Monte Rosa,Superior,altissima,inverno,2026-02-14 00:00:00,2026-02-28 00:00:00,175,28,45
+S06,Hotel Monte Rosa,Superior,alta,inverno,2026-03-01 00:00:00,2026-03-15 00:00:00,135,28,45
+S06,Hotel Monte Rosa,Superior,media,inverno,2026-03-16 00:00:00,2026-04-01 00:00:00,105,28,45
+S06,Hotel Monte Rosa,Superior,alta,inverno,2026-04-02 00:00:00,2026-04-06 00:00:00,135,28,45
+S06,Hotel Monte Rosa,Superior,media,estate,2026-06-27 00:00:00,2026-07-14 00:00:00,90,28,45
+S06,Hotel Monte Rosa,Superior,alta,estate,2026-07-15 00:00:00,2026-08-07 00:00:00,115,28,45
+S06,Hotel Monte Rosa,Superior,altissima,estate,2026-08-08 00:00:00,2026-08-23 00:00:00,150,28,45
+S06,Hotel Monte Rosa,Superior,alta,estate,2026-08-24 00:00:00,2026-08-31 00:00:00,115,28,45
+S06,Hotel Monte Rosa,Superior,bassa,estate,2026-09-01 00:00:00,2026-09-07 00:00:00,65,28,45
+S06,Hotel Monte Rosa,Superior,bassa,inverno,2026-12-06 00:00:00,2026-12-19 00:00:00,80,28,45
+S06,Hotel Monte Rosa,Superior,altissima,inverno,2026-12-20 00:00:00,2026-12-31 00:00:00,175,28,45
+S06,Hotel Monte Rosa,Superior,altissima,inverno,2027-01-01 00:00:00,2027-01-06 00:00:00,180,28,45
+S06,Hotel Monte Rosa,Superior,alta,inverno,2027-01-07 00:00:00,2027-02-13 00:00:00,140,28,45
+S06,Hotel Monte Rosa,Superior,altissima,inverno,2027-02-14 00:00:00,2027-02-28 00:00:00,180,28,45
+S06,Hotel Monte Rosa,Superior,alta,inverno,2027-03-01 00:00:00,2027-03-15 00:00:00,140,28,45
+S06,Hotel Monte Rosa,Superior,media,inverno,2027-03-16 00:00:00,2027-03-24 00:00:00,105,28,45
+S06,Hotel Monte Rosa,Superior,alta,inverno,2027-03-25 00:00:00,2027-03-29 00:00:00,140,28,45
+S06,Hotel Monte Rosa,Superior,media,inverno,2027-03-30 00:00:00,2027-04-06 00:00:00,105,28,45
+,,,,,,,,,
+Nota: i supplementi di pensione sono per notte e a persona; i bambini sotto i 12 anni pagano la meta'.,,,,,,,,,

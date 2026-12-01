@@ -1,0 +1,8 @@
+canale,tipo,commissione_pct,note
+Sito ufficiale,Diretto,0,"Prenotazioni dal sito, tariffa pubblica con sconto del 3%"
+Telefono/Email,Diretto,0,Prenotazioni gestite dalla reception
+StayHub,Portale (OTA),17,"Portale di prenotazione, parita' tariffaria con il sito"
+TravelNest,Portale (OTA),14,"Portale di prenotazione, parita' tariffaria con il sito"
+Agenzia viaggi,Intermediario,10,Commissione sul prezzo di vendita
+Tour operator,Intermediario,18,Tariffa netta contrattuale; il prezzo include gia' lo sconto del contratto
+Convenzione aziendale,Diretto B2B,0,"Aziende convenzionate, sconto 10%"

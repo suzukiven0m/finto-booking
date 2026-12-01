@@ -1,0 +1,20 @@
+id_struttura,tipologia,n_unita,capienza_max
+S01,Standard,14,2
+S01,Superior vista lago,16,3
+S01,Suite,6,4
+S02,Standard,14,2
+S02,Superior vista lago,10,3
+S02,Family,6,4
+S03,Monolocale,6,2
+S03,Bilocale,9,4
+S03,Trilocale,5,6
+S04,Standard,10,2
+S04,Superior,12,3
+S04,Family,6,4
+S04,Suite,4,4
+S05,Standard,8,2
+S05,Comfort,6,3
+S05,Family,4,4
+S06,Standard,12,2
+S06,Superior,8,3
+S06,Family,6,4
